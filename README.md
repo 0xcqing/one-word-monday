@@ -1,11 +1,19 @@
 # One Word Monday
 
-Entry for make.fun bounty u-aldy998-one-word-monday-5ee29a92.
+My entry for the make.fun bounty [u-aldy998-one-word-monday-5ee29a92](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92).
 
-## What
+[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/0xcqing/one-word-monday/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/0xcqing/one-word-monday/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
-A single word that sums up Monday.
+## The entry
 
-## Badges
+A single word: **undertow**.
 
-[![make.fun](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/c/u-aldy998-one-word-monday-5ee29a92)
+## Run
+
+```
+node --experimental-strip-types main.ts
+```
+
+It writes the word to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
