@@ -10,7 +10,7 @@ try {
 }
 
 const filePath = path.join(outputDir, 'entry.txt');
-const word = 'undertow';
+const word = 'undertow'; // the drag of Monday, the underwater current you don't fight
 
 fs.writeFileSync(filePath, word, { encoding: 'utf8', mode: 0o644 });
 
